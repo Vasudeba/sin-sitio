@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /redes/
+Sitemap: https://solucionesinteligentespnmx.netlify.app/sitemap.xml

@@ -1,0 +1,5 @@
+*{box-sizing:border-box}body{margin:0;background:#F5F8FE;color:#15213B;font-family:"Figtree","Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.65}
+header{background:#0A2463;padding:18px 24px}header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px;font-style:italic}
+main{max-width:820px;margin:0 auto;padding:40px 24px 64px}h1{font-family:"Archivo",Arial,sans-serif;font-style:italic;font-weight:800;color:#0A2463;font-size:36px;line-height:1.15;margin:0 0 8px}
+h2{color:#0A2463;font-size:21px;margin:32px 0 8px}a{color:#1E56D9}.muted{color:#4D5B75;font-size:15px}
+footer{background:#061844;color:#AFC3EC;padding:28px 24px;font-size:14px;text-align:center}footer a{color:#D9E5FF}
